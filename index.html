@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Vyshakh B - Software Developer & Creative Thinker">
+    <title>Vyshakh B | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Space+Grotesk:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Animation Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <a href="#" class="logo">VB<span class="highlight">.</span></a>
+
+        <nav class="navbar">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="menu-btn" id="menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h3 class="greeting">Hello, It's Me</h3>
+            <h1 class="name">Vyshakh B</h1>
+            <h3 class="title">And I'm a <span class="typing-text"></span></h3>
+            <p class="description">
+                Building digital experiences with modern technologies.
+                Passionate about creating clean, efficient, and aesthetic solutions.
+            </p>
+            <div class="social-media">
+                <a href="https://www.linkedin.com/in/vyshakh-b-0837b4173" target="_blank"><i
+                        class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+
+        <div class="home-img">
+            <div class="img-box">
+                <img src="assets/copy.png" alt="Vyshakh B">
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <h2 class="heading">My <span class="highlight">Skills</span></h2>
+
+        <div class="skills-container">
+            <!-- Skill Items will be animated -->
+            <div class="skill-card">
+                <i class="fas fa-code"></i>
+                <h3>.NET</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-project-diagram"></i>
+                <h3>TFS</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-infinity"></i>
+                <h3>Azure DevOps</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-file-pdf"></i>
+                <h3>Acrobat DC</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fas fa-database"></i>
+                <h3>SQL</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+            <div class="skill-card">
+                <i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <h2 class="heading">Latest <span class="highlight">Projects</span></h2>
+
+        <div class="projects-container">
+            <div class="projects-container">
+                <!-- Project 1: React Native -->
+                <div class="project-box">
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-lang">
+                            <span class="dot react"></span> React Native
+                        </div>
+                        <h4>Mobile Application</h4>
+                        <p>Cross-platform mobile app built for seamless user experience and performance.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/vyshakhb96" target="_blank" title="View Code"><i
+                                    class="fab fa-github"></i></a>
+                            <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: NextJS -->
+                <div class="project-box">
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-lang">
+                            <span class="dot nextjs"></span> Next.js
+                        </div>
+                        <h4>Modern Web App</h4>
+                        <p>Server-side rendered web application with optimized performance and SEO.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/vyshakhb96" target="_blank" title="View Code"><i
+                                    class="fab fa-github"></i></a>
+                            <a href="#" title="Live Demo"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Python -->
+                <div class="project-box">
+                    <div class="project-overlay"></div>
+                    <div class="project-content">
+                        <div class="project-lang">
+                            <span class="dot python"></span> Python
+                        </div>
+                        <h4>Automation Script</h4>
+                        <p>CI/CD pipeline automation and utility scripts for workflow optimization.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/vyshakhb96" target="_blank" title="View Code"><i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span class="highlight">Me</span></h2>
+
+        <form action="#">
+            <div class="input-box">
+                <input type="text" placeholder="Full Name">
+                <input type="email" placeholder="Email Address">
+            </div>
+            <div class="input-box">
+                <input type="number" placeholder="Mobile Number">
+                <input type="text" placeholder="Email Subject">
+            </div>
+            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+            <input type="submit" value="Send Message" class="btn">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-text">
+            <p>Copyright &copy; 2024 by Vyshakh B | All Rights Reserved.</p>
+        </div>
+        <div class="footer-iconTop">
+            <a href="#home"><i class="fas fa-arrow-up"></i></a>
+        </div>
+    </footer>
+
+    <!-- Scroll Reveal -->
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- Typed.js -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
